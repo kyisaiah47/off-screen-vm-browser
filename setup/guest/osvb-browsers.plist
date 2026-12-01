@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- GUEST LaunchAgent (macOS guest). Keeps both VM browsers running: start-browsers.sh every 30 s.
+     Edit the script path and BROWSER_APP, copy to ~/Library/LaunchAgents/ in the guest, then:
+     launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.example.osvb-browsers.plist -->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.example.osvb-browsers</string>
+  <key>ProgramArguments</key>
+  <array><string>/bin/sh</string><string>/Users/agent/osvb/start-browsers.sh</string></array>
+  <key>EnvironmentVariables</key>
+  <dict><key>BROWSER_APP</key><string>Google Chrome</string></dict>
+  <key>RunAtLoad</key><true/>
+  <key>StartInterval</key><integer>30</integer>
+  <key>StandardOutPath</key><string>/tmp/osvb-browsers.log</string>
+  <key>StandardErrorPath</key><string>/tmp/osvb-browsers.log</string>
+</dict>
+</plist>

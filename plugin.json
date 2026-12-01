@@ -1,0 +1,27 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "off-screen-vm-browser",
+  "version": "0.1.0",
+  "description": "Agents borrow a headed, signed-in browser in a VM over a loopback CDP tunnel. Hooks block host browser launches and cookie wipes.",
+  "author": { "name": "Isaiah Kim", "url": "https://github.com/kyisaiah47" },
+  "homepage": "https://github.com/kyisaiah47/off-screen-vm-browser",
+  "repository": "https://github.com/kyisaiah47/off-screen-vm-browser",
+  "license": "LicenseRef-Isaiah-Kim-Skills",
+  "keywords": ["skills", "codex", "claude-code", "hooks", "browser"],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Off-screen VM Browser",
+        "shortDescription": "A signed-in browser for agents, off your screen",
+        "developerName": "Isaiah Kim",
+        "category": "Productivity",
+        "websiteURL": "https://github.com/kyisaiah47/off-screen-vm-browser",
+        "supportURL": "https://github.com/kyisaiah47/off-screen-vm-browser/issues",
+        "defaultPrompt": ["Check that the VM browser answers and open example.com in an own tab."],
+        "privacyPolicyURL": "https://github.com/kyisaiah47/off-screen-vm-browser/blob/main/PRIVACY.md",
+        "termsOfServiceURL": "https://github.com/kyisaiah47/off-screen-vm-browser/blob/main/LICENSE"
+      },
+      "publication": { "release_notes": "First release: attach helper, wipe guard, challenge hand-off, guard hook, VM and tunnel setup, tests." }
+    }
+  }
+}

@@ -1,0 +1,14 @@
+# GUEST user unit (Linux guest). Keeps both VM browsers running: start-browsers.sh every 30 s.
+#   cp osvb-browsers.service ~/.config/systemd/user/ && systemctl --user enable --now osvb-browsers
+[Unit]
+Description=off-screen-vm-browser: keep the VM browsers running
+After=graphical-session.target
+
+[Service]
+Environment=DISPLAY=:0
+Environment=BROWSER=google-chrome
+ExecStart=/bin/sh -c 'while :; do %h/osvb/start-browsers.sh || true; sleep 30; done'
+Restart=always
+
+[Install]
+WantedBy=default.target

@@ -1,0 +1,8 @@
+{
+  "name": "off-screen-vm-browser",
+  "description": "A signed-in browser for agents, off your screen.",
+  "owner": { "name": "Isaiah Kim" },
+  "plugins": [
+    { "name": "off-screen-vm-browser", "source": "./", "description": "Borrow a headed, signed-in VM browser over a loopback CDP tunnel.", "version": "0.1.0" }
+  ]
+}

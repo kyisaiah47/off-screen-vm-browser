@@ -1,0 +1,8 @@
+{
+  "description": "off-screen-vm-browser: deny host browser launches and cookie/storage wipes before the tool call runs.",
+  "hooks": {
+    "PreToolUse": [
+      { "matcher": "*", "hooks": [ { "type": "command", "command": "python3 \"${CLAUDE_PLUGIN_ROOT}/hooks/guard.py\" check", "timeout": 10 } ] }
+    ]
+  }
+}

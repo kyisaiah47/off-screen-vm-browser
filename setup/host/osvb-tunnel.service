@@ -1,0 +1,15 @@
+# HOST user unit (Linux host). Keeps the CDP tunnel to the VM up.
+#   cp osvb-tunnel.service ~/.config/systemd/user/ && systemctl --user enable --now osvb-tunnel
+[Unit]
+Description=off-screen-vm-browser: CDP tunnel to the VM browsers
+After=network-online.target
+
+[Service]
+Environment=OSVB_GUEST=agent@vm.local
+Environment=OSVB_KEY=%h/.ssh/osvb_vm
+ExecStart=/bin/sh %h/off-screen-vm-browser/setup/host/tunnel.sh
+Restart=always
+RestartSec=5
+
+[Install]
+WantedBy=default.target

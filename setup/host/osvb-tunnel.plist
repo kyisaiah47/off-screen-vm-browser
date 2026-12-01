@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- HOST LaunchAgent (macOS host). Keeps the CDP tunnel to the VM up.
+     Edit the three paths and OSVB_GUEST, copy to ~/Library/LaunchAgents/, then:
+     launchctl bootstrap gui/$(id -u) ~/Library/LaunchAgents/com.example.osvb-tunnel.plist -->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>com.example.osvb-tunnel</string>
+  <key>ProgramArguments</key>
+  <array><string>/bin/sh</string><string>/path/to/off-screen-vm-browser/setup/host/tunnel.sh</string></array>
+  <key>EnvironmentVariables</key>
+  <dict>
+    <key>OSVB_GUEST</key><string>agent@vm.local</string>
+    <key>OSVB_KEY</key><string>/Users/you/.ssh/osvb_vm</string>
+  </dict>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><true/>
+  <key>ProcessType</key><string>Background</string>
+  <key>StandardErrorPath</key><string>/tmp/osvb-tunnel.log</string>
+</dict>
+</plist>

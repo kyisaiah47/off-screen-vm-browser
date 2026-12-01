@@ -1,0 +1,12 @@
+{
+  "name": "off-screen-vm-browser-marketplace",
+  "interface": { "displayName": "Off-screen VM Browser" },
+  "plugins": [
+    {
+      "name": "off-screen-vm-browser",
+      "source": { "source": "local", "path": "./" },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

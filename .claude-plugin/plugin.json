@@ -1,0 +1,13 @@
+{
+  "name": "off-screen-vm-browser",
+  "displayName": "Off-screen VM Browser",
+  "version": "0.1.0",
+  "description": "Agents borrow a headed, signed-in browser in a VM over a loopback CDP tunnel. Hooks block host browser launches and cookie wipes.",
+  "author": { "name": "Isaiah Kim", "url": "https://github.com/kyisaiah47" },
+  "homepage": "https://github.com/kyisaiah47/off-screen-vm-browser",
+  "repository": "https://github.com/kyisaiah47/off-screen-vm-browser",
+  "license": "LicenseRef-Isaiah-Kim-Skills",
+  "keywords": ["hooks", "browser", "cdp", "claude-code", "codex", "vm"],
+  "hooks": "./hooks/hooks.json",
+  "skills": "./skills/"
+}

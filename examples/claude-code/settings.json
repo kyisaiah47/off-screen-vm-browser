@@ -1,0 +1,11 @@
+{
+  "hooks": {
+    "PreToolUse": [
+      { "matcher": "*", "hooks": [ { "type": "command", "command": "python3 ~/.off-screen-vm-browser/guard.py check", "timeout": 10 } ] }
+    ]
+  },
+  "env": {
+    "OSVB_SIGNED_IN_URL": "http://127.0.0.1:19300",
+    "OSVB_CAPTURE_URL": "http://127.0.0.1:19301"
+  }
+}

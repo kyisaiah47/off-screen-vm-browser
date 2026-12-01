@@ -1,0 +1,17 @@
+{
+  "name": "off-screen-vm-browser",
+  "version": "0.1.0",
+  "description": "Borrow a headed, signed-in browser that runs in a VM, off your screen. Attach helper with tab ownership and locks, a cookie-wipe guard, a CAPTCHA hand-off, and hooks for Claude Code and Codex.",
+  "type": "module",
+  "exports": { ".": "./lib/index.mjs" },
+  "bin": { "osvb": "./bin/osvb.mjs" },
+  "files": ["lib/", "bin/", "hooks/", "setup/", "skills/"],
+  "scripts": { "test": "node --test && python3 -m unittest discover -s tests" },
+  "engines": { "node": ">=20" },
+  "peerDependencies": { "puppeteer-core": ">=22" },
+  "peerDependenciesMeta": { "puppeteer-core": { "optional": true } },
+  "keywords": ["cdp", "puppeteer", "browser-automation", "claude-code", "codex", "hooks", "vm", "agents"],
+  "license": "SEE LICENSE IN LICENSE",
+  "author": "Isaiah Kim (https://github.com/kyisaiah47)",
+  "private": true
+}

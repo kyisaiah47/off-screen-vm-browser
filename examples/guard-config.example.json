@@ -1,0 +1,7 @@
+{
+  "deny_tools": ["^mcp__claude-in-chrome__", "^mcp__(remote-devices__)?Claude_Browser__"],
+  "guest_paths": ["/guest/"],
+  "exempt_paths": [],
+  "signed_in_port": 19300,
+  "capture_port": 19301
+}
