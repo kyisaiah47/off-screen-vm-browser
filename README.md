@@ -32,6 +32,8 @@ The browser runs headed inside a VM on a persistent profile that you sign in to 
 
 The VM window can stay minimized or on another desktop. Nothing the agents do reaches your screen, your keyboard focus or your speakers. When a site asks for a CAPTCHA, the agent stops and tells you. You open the VM window, clear the check by hand and leave the browser running.
 
+<p align="center"><img src="assets/fig-overview.png" width="100%" alt="Two panels. Left: a hand rests on a mouse in front of a monitor whose screen stays clear. Right: the robot agent types at a green browser window inside a white box set off to the side."></p>
+
 ```mermaid
 flowchart LR
     subgraph Host["Your machine"]

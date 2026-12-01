@@ -4,6 +4,8 @@
 
 *The browser runs headed in a VM, and agents reach it through a loopback tunnel.*
 
+<p align="center"><img src="../assets/fig-overview.png" width="100%" alt="Two panels. Left: a hand rests on a mouse in front of a monitor whose screen stays clear. Right: the robot agent types at a green browser window inside a white box set off to the side."></p>
+
 Automation browsers on the host get in the way of the person at the keyboard. A window opens over the editor, takes focus in the middle of a sentence or plays a video's sound. Moving those windows off screen is fragile, because the operating system brings them back whenever the browser opens a tab.
 
 A VM removes the problem instead of hiding it. The browser draws to the guest's display, so nothing reaches your screen, your focus or your speakers. The VM window can stay minimized or on another desktop, and you open it only when you want to watch or step in.

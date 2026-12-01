@@ -4,6 +4,8 @@
 
 *Agents disconnect, close only their own tabs, take a lock when they share an account, and never raise a window or play sound.*
 
+<p align="center"><img src="../assets/fig-borrow.png" width="100%" alt="Three panels. The robot slides its own green tab in beside the grey tabs in the VM box, works with it, then takes only its own tab and walks away, leaving the box and every grey tab in place."></p>
+
 The VM browser is shared. Several agents use it at once, sessions persist across runs, and you may be looking at a tab yourself. One careless call breaks the browser for everyone else.
 
 ## The rule
@@ -38,6 +40,8 @@ try {
 ```
 
 ## The lock
+
+<p align="center"><img src="../assets/fig-lock.png" width="100%" alt="Two panels. Left: two robots reach for the same green window, and a red X marks the second one. Right: one robot works inside the padlocked box while the other waits its turn outside."></p>
 
 Own tabs keep agents apart for most work. Two agents driving the same account still race on the same session, even from separate tabs. `lock: '<key>'` takes a file lock for that key until `done()`. The lock is exclusive across processes and within one process. A lock left by a dead process is taken over. A live holder is never evicted: the waiter times out with `LOCK_TIMEOUT` and the holder's pid and owner in the message.
 

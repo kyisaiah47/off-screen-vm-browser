@@ -4,6 +4,8 @@
 
 *On a CAPTCHA the agent halts, and you clear it in the VM window.*
 
+<p align="center"><img src="../assets/fig-challenge.png" width="100%" alt="Three panels. Left: the green window in the VM box shows a puzzle with a missing piece, and the robot steps back with its hands up under a red X. Middle: a person's hand reaches in and places the missing piece. Right: the puzzle is gone and the robot works at the green window again."></p>
+
 A headed, signed-in browser meets fewer bot checks, but it still meets some. An agent that retries through a challenge, or tries to solve it, gets the account flagged faster. A person clearing it by hand takes a few seconds.
 
 The VM makes the hand-off cheap. The browser is already running with the challenge on screen. You open the VM window, clear it, and close the window again. The agent never needs a new session.

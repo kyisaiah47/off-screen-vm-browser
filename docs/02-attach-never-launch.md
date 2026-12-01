@@ -4,6 +4,8 @@
 
 *A hook blocks any browser launch on the host.*
 
+<p align="center"><img src="../assets/fig-launch.png" width="100%" alt="Two panels. Left: the robot tries to unwrap its own browser package on the host desk, and a red X marks it as blocked. Right: the robot plugs a cable into the side of the VM box, whose green window glows inside."></p>
+
 Agents reach for whatever they know. Asked to check a page, many will write a Playwright script that starts a fresh Chromium on your machine. That browser opens on your screen, holds no sessions, and gets the sign-in prompts and bot checks the VM browser was set up to avoid.
 
 An instruction in the prompt does not stop this reliably. A long task or a summarised history can outweigh it. The check has to run outside the model, before the tool call.

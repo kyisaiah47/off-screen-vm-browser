@@ -4,6 +4,8 @@
 
 *Cookie and storage clears are refused there, and a second clean browser takes the jobs that need an empty jar.*
 
+<p align="center"><img src="../assets/fig-wipe.png" width="100%" alt="Three panels. Left: the robot raises an eraser at the padlocked signed-in browser box, and a red X marks it as blocked. Middle: the robot walks away with the eraser lowered. Right: the robot wipes the green window in the open capture browser box."></p>
+
 A screenshot script often clears cookies first so every shot starts from the same state. `Network.clearBrowserCookies` is browser-wide. Sent to the signed-in browser, that one call signs you out of every site, and every session has to be restored by hand.
 
 ## The rule
